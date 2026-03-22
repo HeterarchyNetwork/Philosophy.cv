@@ -1,0 +1,2 @@
+# Philosophy.cv
+Public Domain
